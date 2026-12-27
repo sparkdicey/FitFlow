@@ -1899,3 +1899,6 @@ svg {
 @media (prefers-reduced-motion:reduce) { .session-confetti { display:none; } }
 
 .fit-dialog .secondary-button.confirm-no { background:var(--secondary); color:var(--foreground); border:0; }
+
+.with-nav .sticky-action { bottom:calc(66px + env(safe-area-inset-bottom)); }
+.with-nav:has(.sticky-action) .page-content { padding-bottom:180px; }
